@@ -12,14 +12,15 @@
   // ---------------------------------------------------------------------------
   const CONFIG = {
     // Launch moment, with explicit offset so every visitor counts to the same instant.
-    launch: '2026-10-09T12:00:00+04:30',        // Friday 17 Mizan/Mehr 1405, 12:00 noon Kabul
+    launch: '2027-03-21T12:00:00+04:30',        // Sunday 1 Hamal/Farvardin 1406, 12:00 noon Kabul
     // When the countdown was announced — used for the "journey" progress bar.
-    announced: '2026-09-29T00:00:00+04:30',
+    announced: '2026-11-26T00:00:00+04:30',     // تاریخ شروع شمارش (امروز) برای نوار پیشرفت
     timeZone: 'Asia/Kabul',
     whatsapp: '93728000690',                     // international format, no + or 0
     // Optional: once launched, send visitors here (leave empty to stay on this page).
     launchUrl: '',
   };
+
 
   // ---------------------------------------------------------------------------
   // Copy
@@ -184,7 +185,7 @@
         : `${get('weekday')}, ${get('day')} ${get('month')} ${get('year')}`;
       return `${day} · ${time} ${t('localTime')}`;
     } catch (e) {
-      return lang === 'fa' ? 'جمعه ۱۷ میزان ۱۴۰۵ · ۱۲:۰۰ به وقت کابل' : 'Friday, 9 October 2026 · 12:00 Kabul time';
+      return lang === 'fa' ? 'یکشنبه ۱ حمل ۱۴۰۶ · ۱۲:۰۰ به وقت کابل' : 'Sunday, 21 March 2027 · 12:00 Kabul time';
     }
   }
 
